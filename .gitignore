@@ -1,0 +1,12 @@
+# Arquivos de planejamento e apresentação (não incluir no repositório)
+PLANO_IMPLEMENTACAO.md
+ROTEIRO_APRESENTACAO.md
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+env/
+.env
