@@ -15,20 +15,20 @@ A planilha de vendas é lida com **Pandas**. O programa cria a coluna `faturamen
 ## 1. Estrutura do projeto
 
 ```
-atividade_bruno/
-├── brunoCesarSampaioRibeiroDeAssis.xlsx   # base de dados (60 linhas, cabeçalho do Tema 1)
-├── analise_vendas.py                      # programa principal da análise
-├── gerar_planilha.py                      # script que criou a planilha (NumPy + Pandas)
-├── requirements.txt                       # bibliotecas necessárias
-├── README.md                              # este arquivo
-├── PLANO_IMPLEMENTACAO.md                 # planejamento da atividade e do código
-├── ROTEIRO_APRESENTACAO.md                # roteiro do vídeo de 4 a 7 minutos
-└── graficos/                              # PNGs gerados pelo programa
-    ├── 01_faturamento_por_categoria.png   # barras (obrigatório)
-    ├── 02_faturamento_por_mes.png         # linha  (obrigatório)
-    ├── 03_faturamento_por_regiao.png      # barras (obrigatório: "pizza ou barras")
-    ├── 04_faturamento_por_produto.png     # barras horizontais (extra)
-    └── 05_regiao_centro_oeste.png         # gráfico do filtro por região (extra)
+├── README.md                                  # este arquivo (na raiz do repositório)
+└── atividade_bruno/
+    ├── brunoCesarSampaioRibeiroDeAssis.xlsx   # base de dados (60 linhas, cabeçalho do Tema 1)
+    ├── analise_vendas.py                      # programa principal da análise
+    ├── gerar_planilha.py                      # script que criou a planilha (NumPy + Pandas)
+    ├── requirements.txt                       # bibliotecas necessárias
+    ├── PLANO_IMPLEMENTACAO.md                 # planejamento da atividade e do código
+    ├── ROTEIRO_APRESENTACAO.md                # roteiro do vídeo de 4 a 7 minutos
+    └── graficos/                              # PNGs gerados pelo programa
+        ├── 01_faturamento_por_categoria.png   # barras (obrigatório)
+        ├── 02_faturamento_por_mes.png         # linha  (obrigatório)
+        ├── 03_faturamento_por_regiao.png      # barras (obrigatório: "pizza ou barras")
+        ├── 04_faturamento_por_produto.png     # barras horizontais (extra)
+        └── 05_regiao_centro_oeste.png         # gráfico do filtro por região (extra)
 ```
 
 ### Cabeçalho da planilha (exatamente como pede o Tema 1)
